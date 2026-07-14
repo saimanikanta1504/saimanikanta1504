@@ -1,6 +1,6 @@
 # Hi, I'm Sai Manikanta👋
 
-🎓 BTech CSE Student  
+🎓 BTech CSE(AI&ML) Student  
 💻 Learning Python & Web Development  
 🚀 Goal: Software Engineer Abroad
 
